@@ -15,7 +15,7 @@ on:
         required: false
         default: true
   schedule:
-    - cron: '0 0 * * *'  # 08:00 Beijing / 09:00 Tokyo
+    - cron: '17 5,11,17,23 * * *'  # 08:00 Beijing / 09:00 Tokyo
 
 permissions: {}
 
